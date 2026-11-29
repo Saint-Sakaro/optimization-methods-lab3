@@ -1,0 +1,5 @@
+﻿scenario,budget,blocked,status,score_milp,score_lp,integrality_gap_percent,mip_gap,nodes,cost,selected,covered_count,greedy_feasible,greedy_score,greedy_gap_percent,milp_seconds,greedy_seconds
+base,42.0,,Optimal,99.0,105.0,6.0606060606060606,0.0,0,39.0,"C02, C05, C14",16,True,99.0,0.0,0.0031289998441934586,0.00018320814706385136
+deficit,33.6,,Optimal,65.0,82.30909090909091,26.629370629370634,0.0,1,28.0,"C02, C14",12,True,65.0,0.0,0.0037793340161442757,0.0001402080524712801
+stress,29.4,C02,Optimal,45.0,46.24444444444444,2.765432098765422,0.0,0,29.0,"C01, C14",9,True,45.0,0.0,0.0003975830040872097,0.00011204206384718418
+shortage,10.0,,Infeasible,,,,,0,,,,False,,,0.0001305420882999897,6.258301436901093e-05

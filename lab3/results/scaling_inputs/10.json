@@ -1,0 +1,407 @@
+{
+  "student": {
+    "name": "Белов Фёдор Павлович",
+    "group": "Б24-527",
+    "N": 3,
+    "Q": 2,
+    "Y": 26,
+    "variant": 12,
+    "seed": 10203
+  },
+  "instance_seed": 11213,
+  "budget": 26.84,
+  "side_m": 81.6496580927726,
+  "units": {
+    "coordinates": "м",
+    "installation_cost": "у. е.",
+    "weight": "баллы приоритета"
+  },
+  "generator": {
+    "kind": "random_anchored_scaling",
+    "rng": "NumPy PCG64",
+    "point_jitter_m": [
+      -3,
+      3
+    ],
+    "site_jitter_m": [
+      -4,
+      4
+    ],
+    "radius_range_m": [
+      27,
+      34
+    ],
+    "cost_integer_range_inclusive": [
+      8,
+      16
+    ],
+    "weight_integer_range_inclusive": [
+      2,
+      10
+    ],
+    "scaling_budget_fraction": 0.22,
+    "scaling_anchor_offset_range_m": [
+      3,
+      20
+    ]
+  },
+  "candidates": [
+    {
+      "id": "C01",
+      "x": 61.48,
+      "y": 64.68,
+      "radius": 31.39,
+      "cost": 15,
+      "available": true
+    },
+    {
+      "id": "C02",
+      "x": 14.18,
+      "y": 71.25,
+      "radius": 32.91,
+      "cost": 16,
+      "available": true
+    },
+    {
+      "id": "C03",
+      "x": 7.53,
+      "y": 74.06,
+      "radius": 32.98,
+      "cost": 15,
+      "available": true
+    },
+    {
+      "id": "C04",
+      "x": 58.11,
+      "y": 42.24,
+      "radius": 27.53,
+      "cost": 14,
+      "available": true
+    },
+    {
+      "id": "C05",
+      "x": 53.92,
+      "y": 6.91,
+      "radius": 31.58,
+      "cost": 8,
+      "available": true
+    },
+    {
+      "id": "C06",
+      "x": 30.13,
+      "y": 23.49,
+      "radius": 29.17,
+      "cost": 8,
+      "available": true
+    },
+    {
+      "id": "C07",
+      "x": 36.11,
+      "y": 74.7,
+      "radius": 29.91,
+      "cost": 11,
+      "available": true
+    },
+    {
+      "id": "C08",
+      "x": 9.21,
+      "y": 34.86,
+      "radius": 32.13,
+      "cost": 12,
+      "available": true
+    },
+    {
+      "id": "C09",
+      "x": 7.94,
+      "y": 24.58,
+      "radius": 31.61,
+      "cost": 15,
+      "available": true
+    },
+    {
+      "id": "C10",
+      "x": 64.58,
+      "y": 7.02,
+      "radius": 29.19,
+      "cost": 8,
+      "available": true
+    }
+  ],
+  "points": [
+    {
+      "id": "P01",
+      "x": 5.51,
+      "y": 18.51,
+      "weight": 5,
+      "required": true
+    },
+    {
+      "id": "P02",
+      "x": 11.88,
+      "y": 23.11,
+      "weight": 9,
+      "required": false
+    },
+    {
+      "id": "P03",
+      "x": 41.3,
+      "y": 21.16,
+      "weight": 5,
+      "required": false
+    },
+    {
+      "id": "P04",
+      "x": 17.08,
+      "y": 32.11,
+      "weight": 9,
+      "required": false
+    },
+    {
+      "id": "P05",
+      "x": 2.06,
+      "y": 33.82,
+      "weight": 7,
+      "required": false
+    },
+    {
+      "id": "P06",
+      "x": 57.45,
+      "y": 48.07,
+      "weight": 7,
+      "required": false
+    },
+    {
+      "id": "P07",
+      "x": 59.69,
+      "y": 5.21,
+      "weight": 9,
+      "required": false
+    },
+    {
+      "id": "P08",
+      "x": 51.96,
+      "y": 70.64,
+      "weight": 7,
+      "required": false
+    },
+    {
+      "id": "P09",
+      "x": 59.8,
+      "y": 12.77,
+      "weight": 7,
+      "required": false
+    },
+    {
+      "id": "P10",
+      "x": 0.72,
+      "y": 25.99,
+      "weight": 5,
+      "required": false
+    },
+    {
+      "id": "P11",
+      "x": 32.26,
+      "y": 5.46,
+      "weight": 9,
+      "required": false
+    },
+    {
+      "id": "P12",
+      "x": 0.5,
+      "y": 12.21,
+      "weight": 7,
+      "required": false
+    },
+    {
+      "id": "P13",
+      "x": 16.34,
+      "y": 28.99,
+      "weight": 10,
+      "required": true
+    }
+  ],
+  "coverage": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ]
+  ],
+  "scenarios": [
+    {
+      "id": "base",
+      "name": "Базовый",
+      "budget_factor": 1.0,
+      "block_base_camera": false
+    },
+    {
+      "id": "deficit",
+      "name": "Бюджет −20%",
+      "budget_factor": 0.8,
+      "block_base_camera": false
+    },
+    {
+      "id": "stress",
+      "name": "Бюджет −30% и отказ площадки",
+      "budget_factor": 0.7,
+      "block_base_camera": true
+    },
+    {
+      "id": "shortage",
+      "name": "Аварийный бюджет 10",
+      "budget_factor": 0.23809523809523808,
+      "block_base_camera": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+Running HiGHS 1.12.0 (git hash: 755a8e0): Copyright (c) 2025 HiGHS under MIT licence terms
+Writing the model to /Users/fedorbelov/Documents/Optimization methods/lab3/results/models/shortage_lp.lp
+LP has 41 rows; 35 cols; 201 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 2e+01]
+  Cost    [2e+00, 1e+01]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+01, 1e+01]
+Presolving model
+39 rows, 33 cols, 193 nonzeros  0s
+39 rows, 33 cols, 193 nonzeros  0s
+Presolve reductions: rows 39(-2); columns 33(-2); nonzeros 193(-8) 
+Solving the presolved LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 0s
+         20     2.0000999238e+00 0s
+Model status        : Infeasible
+Simplex   iterations: 20
+Objective value     :  2.0000000000e+00
+HiGHS run time      :          0.00

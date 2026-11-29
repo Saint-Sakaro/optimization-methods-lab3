@@ -1,0 +1,52 @@
+Running HiGHS 1.12.0 (git hash: 755a8e0): Copyright (c) 2025 HiGHS under MIT licence terms
+MIP has 27 rows; 23 cols; 102 nonzeros; 23 integer variables (21 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 2e+01]
+  Cost    [5e+00, 1e+01]
+  Bound   [1e+00, 1e+00]
+  RHS     [3e+01, 3e+01]
+Presolving model
+25 rows, 19 cols, 90 nonzeros  0s
+14 rows, 14 cols, 53 nonzeros  0s
+14 rows, 14 cols, 53 nonzeros  0s
+Presolve reductions: rows 14(-13); columns 14(-9); nonzeros 53(-49) 
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   14 rows
+   14 cols (14 binary, 0 integer, 0 implied int., 0 continuous, 0 domain fixed)
+   53 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ J       0       0         0   0.00%   -inf            -66                Large        0      0      0         0     0.0s
+ R       0       0         0   0.00%   -87.6           -82                6.83%        0      0      0        10     0.0s
+
+42.9% inactive integer columns, restarting
+         0       0         0   0.00%   -82             -82                0.00%        0     14      0        12     0.0s
+
+Solving report
+  Status            Optimal
+  Primal bound      -82
+  Dual bound        -82
+  Gap               0%
+  P-D integral      6.40291673133e-05
+  Solution status   feasible
+                    -82 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.00
+  Max sub-MIP depth 0
+  Nodes             0
+  Repair LPs        0
+  LP iterations     12
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
