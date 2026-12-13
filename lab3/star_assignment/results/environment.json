@@ -1,0 +1,27 @@
+{
+  "python": "3.12.16",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "highs": "1.12.0",
+  "repeats": 10,
+  "timing": "perf_counter around Highs.run, excludes model construction, export and verification",
+  "run_order": "ascending M then MILP/LP on even index, descending M then LP/MILP on odd index",
+  "options": {
+    "presolve": "on",
+    "threads": 1,
+    "random_seed": 10203,
+    "time_limit": 30.0,
+    "primal_feasibility_tolerance": 1e-09,
+    "dual_feasibility_tolerance": 1e-09,
+    "mip_feasibility_tolerance": 1e-09,
+    "mip_rel_gap": 0.0,
+    "mip_abs_gap": 0.0,
+    "output_flag": true,
+    "log_to_console": false
+  },
+  "source_sha256": {
+    "variant_12.json": "ca61dff3e3ac68f58c610b9e34f128a68843b51e9a81e9016f91a181c13f4f95",
+    "model.py": "014a24c36d32f7160ab4d209eb01f6e0c2c67181150fd4ddda18384ff3ec6080",
+    "verify.py": "225d3ae2f3ac849d9b3e8c70d692da8e41993d19538606492fd5cebdf973d949",
+    "run_experiment.py": "da09726854cced819a9afa0d02d8c7dc67a3c8e2e1719310fa849ac1ac2b8700"
+  }
+}
